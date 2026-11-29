@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>استبيان فزعة | نابيكس</title>
+<meta name="description" content="دقيقتين بس. ما يحتاج تسجيل، وكل الأسئلة اختيارية إلا الأول.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://nabix.sa/ar/survey/">
+<link rel="alternate" hreflang="ar" href="https://nabix.sa/ar/survey/"><link rel="alternate" hreflang="en" href="https://nabix.sa/survey/">
+<meta property="og:title" content="ساعدنا نبني فزعة صح"><meta property="og:description" content="دقيقتين بس. ما يحتاج تسجيل، وكل الأسئلة اختيارية إلا الأول."><meta property="og:url" content="https://nabix.sa/ar/survey/"><meta property="og:image" content="https://nabix.sa/share-ar.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#05090B">
+<script data-goatcounter="https://nabix.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Readex+Pro:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05090B;--bg2:#0A1316;--card:rgba(255,255,255,.04);--ink:#EAF3F2;--muted:#8EA4A3;--line:rgba(255,255,255,.1);--teal:#19C9B6;--brass:#F2B544;--fazaa:#FF3D52;--font:"Readex Pro","Geist",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg)}
+body{margin:0;background:radial-gradient(80% 50% at 50% 0,rgba(25,201,182,.10),transparent 70%),var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+header .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}.brand svg{width:28px;height:28px}.brand b{font-size:19px;font-weight:600}
+.lang{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:14px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.3;margin:28px 0 8px;text-wrap:balance;font-weight:650}
+.lead{color:var(--muted);margin:0 0 22px}
+.idea{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin-bottom:26px}
+.idea h2{font-size:15px;color:var(--teal);margin:0 0 6px;font-weight:600}.idea p{margin:0 0 10px}.idea p:last-child{margin:0;color:var(--muted);font-size:15.5px}
+.idea b{color:#fff}
+.q{border:0;margin:0 0 24px;padding:0}
+legend{font-weight:600;font-size:17.5px;margin-bottom:12px;padding:0;line-height:1.5}
+legend .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(25,201,182,.14);color:var(--teal);font-size:13px;margin-inline-end:9px;vertical-align:1px}
+legend em{font-style:normal;font-size:12.5px;color:var(--fazaa);border:1px solid rgba(255,61,82,.4);border-radius:99px;padding:1px 8px;margin-inline-start:6px;vertical-align:2px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:15.5px;transition:background .15s,border-color .15s,color .15s}
+.chip input:checked+span{background:var(--teal);border-color:var(--teal);color:#032521;font-weight:600}
+.chip input:focus-visible+span{outline:2px solid var(--brass);outline-offset:2px}
+label.t{display:block;font-weight:600;margin:0 0 10px;font-size:17.5px}
+textarea,input[type=text]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+textarea{min-height:96px;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:2px solid var(--teal);outline-offset:1px}
+.box{border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:0 0 24px}
+.box h3{margin:0 0 4px;font-size:17.5px}.box p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:15px;cursor:pointer}
+.consent input{width:22px;height:22px;accent-color:var(--teal);flex:none;margin-top:3px}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0}
+.send{position:sticky;bottom:0;padding:14px 0 calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(to top,var(--bg) 70%,transparent)}
+button{font:inherit;font-weight:600;font-size:17px;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(100deg,var(--teal),var(--brass));color:#03201d;cursor:pointer}
+button:disabled{opacity:.6}button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.msg{min-height:22px;color:var(--brass);font-size:14.5px;text-align:center;margin:8px 0 0}
+.priv{color:var(--muted);font-size:13.5px;margin:6px 0 30px}
+.done{text-align:center;padding:60px 0}.done h2{font-size:32px;margin:0 0 8px}.done p{color:var(--muted)}
+.done .acts{display:grid;gap:10px;max-width:360px;margin:24px auto 0}
+.done a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:16px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+footer{color:var(--muted);font-size:13px;padding:24px 0 40px;border-top:1px solid var(--line)}
+.num{font-family:"Geist",system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:no-preference){.chip span{transition:background .15s,border-color .15s,transform .12s}.chip:active span{transform:scale(.97)}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="/ar/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19C9B6"/><stop offset="1" stop-color="#F2B544"/></linearGradient></defs><path d="M32 6 58 32 32 58 6 32Z" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linejoin="round"/><path d="M32 20 44 32 32 44 20 32Z" fill="url(#lg)"/></svg><b>نابيكس</b></a><a class="lang" href="/survey/" hreflang="en">English</a></div></header>
+<main class="wrap">
+<div id="form">
+<h1>ساعدنا نبني فزعة صح</h1>
+<p class="lead">دقيقتين بس. ما يحتاج تسجيل، وكل الأسئلة اختيارية إلا الأول.</p>
+<section class="idea"><h2>الفكرة</h2><p><b>فزعة</b> مساعد ذكي يفهم لهجتنا. تكلمه كتابة أو صوت، ويسوي عنك: يذكرك بمواعيدك وأدويتك وأدوية أهلك، وينبهك قبل ما تنتهي هويتك أو استمارتك أو تأمينك، ويكتب لك رسائلك وتهانيك، ويرتب يومك كل صبح. وتقدر تضيف فرد من عايلتك وتذكره عنك.</p><p>فيه نسخة <b>مجانية دايماً</b>، واشتراك <b>برايم</b> بـ 199.99 ريال بالسنة، و<b>إيليت</b> لك ولفرد من العائلة بـ 299.99 ريال بالسنة.</p></section>
+<form id="f" novalidate>
+<fieldset class="q" id="q-intent"><legend><span class="n num">1</span>بعد ما قريت الفكرة، وش أقرب لك؟ <em>لازم</em></legend><div class="chips"><label class="chip"><input type="radio" name="intent" value="try_free"><span>أجربه ببلاش وأشوف</span></label><label class="chip"><input type="radio" name="intent" value="pay_if_good"><span>أدفع عليه لو عجبني</span></label><label class="chip"><input type="radio" name="intent" value="maybe"><span>يمكن، مو متأكد</span></label><label class="chip"><input type="radio" name="intent" value="no_need"><span>ما أحتاجه</span></label></div></fieldset><fieldset class="q" id="q-pains"><legend><span class="n num">2</span>وش أكثر شي ينسيك أو يتعبك؟ (اختر اللي ينطبق)</legend><div class="chips"><label class="chip"><input type="checkbox" name="pains" value="appointments"><span>المواعيد</span></label><label class="chip"><input type="checkbox" name="pains" value="meds"><span>الأدوية (لي أو لأهلي)</span></label><label class="chip"><input type="checkbox" name="pains" value="documents"><span>تجديد الهوية والاستمارة والتأمين</span></label><label class="chip"><input type="checkbox" name="pains" value="bills"><span>الفواتير والأقساط</span></label><label class="chip"><input type="checkbox" name="pains" value="kids"><span>مواعيد العيال والمدرسة</span></label><label class="chip"><input type="checkbox" name="pains" value="customers"><span>الرد على عملائي</span></label><label class="chip"><input type="checkbox" name="pains" value="cooking"><span>وش أطبخ اليوم</span></label><label class="chip"><input type="checkbox" name="pains" value="budget"><span>وين تروح فلوسي</span></label><label class="chip"><input type="checkbox" name="pains" value="messages"><span>كتابة الرسائل والتهاني</span></label></div></fieldset><fieldset class="q" id="q-now"><legend><span class="n num">3</span>وش تستخدم الحين عشان ما تنسى؟</legend><div class="chips"><label class="chip"><input type="checkbox" name="now" value="phone_reminders"><span>تذكيرات الجوال</span></label><label class="chip"><input type="checkbox" name="now" value="chatgpt"><span>ChatGPT أو مساعد ثاني</span></label><label class="chip"><input type="checkbox" name="now" value="paper"><span>ورقة أو ملاحظات</span></label><label class="chip"><input type="checkbox" name="now" value="family_group"><span>قروب العايلة</span></label><label class="chip"><input type="checkbox" name="now" value="other_app"><span>تطبيق ثاني</span></label><label class="chip"><input type="checkbox" name="now" value="nothing"><span>ولا شي، أعتمد على ذاكرتي</span></label></div></fieldset><fieldset class="q" id="q-price"><legend><span class="n num">4</span>لو عجبك، كم تشوفه سعر معقول بالشهر؟</legend><div class="chips"><label class="chip"><input type="radio" name="price" value="0"><span>ما أدفع، المجاني يكفيني</span></label><label class="chip"><input type="radio" name="price" value="10_19"><span>10 إلى 19 ريال</span></label><label class="chip"><input type="radio" name="price" value="20_29"><span>20 إلى 29 ريال</span></label><label class="chip"><input type="radio" name="price" value="30_49"><span>30 إلى 49 ريال</span></label><label class="chip"><input type="radio" name="price" value="50p"><span>50 ريال وأكثر</span></label></div></fieldset><fieldset class="q" id="q-billing"><legend><span class="n num">5</span>تفضل تدفع شهري ولا سنوي؟</legend><div class="chips"><label class="chip"><input type="radio" name="billing" value="monthly"><span>شهري</span></label><label class="chip"><input type="radio" name="billing" value="yearly"><span>سنوي (أرخص)</span></label><label class="chip"><input type="radio" name="billing" value="either"><span>ما يفرق</span></label></div></fieldset><fieldset class="q" id="q-worry"><legend><span class="n num">6</span>وش ممكن يخليك تتردد؟</legend><div class="chips"><label class="chip"><input type="checkbox" name="worry" value="privacy"><span>الخصوصية</span></label><label class="chip"><input type="checkbox" name="worry" value="price"><span>السعر</span></label><label class="chip"><input type="checkbox" name="worry" value="new_company"><span>ما أعرف الشركة</span></label><label class="chip"><input type="checkbox" name="worry" value="have_alt"><span>عندي بديل</span></label><label class="chip"><input type="checkbox" name="worry" value="arabic"><span>يفهم لهجتي ولا لا</span></label><label class="chip"><input type="checkbox" name="worry" value="no_need"><span>ما أحس إني أحتاجه</span></label><label class="chip"><input type="checkbox" name="worry" value="nothing"><span>ولا شي</span></label></div></fieldset>
+<div class="q"><label class="t" for="wish">لو فزعة يسوي لك شي واحد بس، وش تبيه يكون؟</label><textarea id="wish" name="wish" maxlength="500" placeholder="مثلاً: يذكر أمي بدواها"></textarea></div>
+<div class="q"><label class="t" for="ideas">عندك اقتراح أو فكرة؟ اكتبها هنا</label><textarea id="ideas" name="ideas" maxlength="1000" placeholder="أي شي: ميزة تبيها، شي ما عجبك، فكرة جديدة…"></textarea></div>
+<fieldset class="q" id="q-life"><legend><span class="n num">7</span>وضعك (اختياري)</legend><div class="chips"><label class="chip"><input type="checkbox" name="life" value="employee"><span>موظف</span></label><label class="chip"><input type="checkbox" name="life" value="student"><span>طالب</span></label><label class="chip"><input type="checkbox" name="life" value="kids"><span>عندي أطفال</span></label><label class="chip"><input type="checkbox" name="life" value="parents"><span>أتابع أمور والديّ</span></label><label class="chip"><input type="checkbox" name="life" value="business"><span>عندي مشروع أو شغل حر</span></label><label class="chip"><input type="checkbox" name="life" value="retired"><span>متقاعد</span></label></div></fieldset><fieldset class="q" id="q-age"><legend><span class="n num">8</span>عمرك (اختياري)</legend><div class="chips"><label class="chip"><input type="radio" name="age" value="18-24"><span>18–24</span></label><label class="chip"><input type="radio" name="age" value="25-34"><span>25–34</span></label><label class="chip"><input type="radio" name="age" value="35-44"><span>35–44</span></label><label class="chip"><input type="radio" name="age" value="45-54"><span>45–54</span></label><label class="chip"><input type="radio" name="age" value="55+"><span>55+</span></label></div></fieldset><fieldset class="q" id="q-gender"><legend><span class="n num">9</span>الجنس (اختياري)</legend><div class="chips"><label class="chip"><input type="radio" name="gender" value="m"><span>ذكر</span></label><label class="chip"><input type="radio" name="gender" value="f"><span>أنثى</span></label></div></fieldset><fieldset class="q" id="q-city"><legend><span class="n num">10</span>مدينتك (اختياري)</legend><div class="chips"><label class="chip"><input type="radio" name="city" value="riyadh"><span>الرياض</span></label><label class="chip"><input type="radio" name="city" value="jeddah"><span>جدة</span></label><label class="chip"><input type="radio" name="city" value="makkah"><span>مكة</span></label><label class="chip"><input type="radio" name="city" value="madinah"><span>المدينة</span></label><label class="chip"><input type="radio" name="city" value="eastern"><span>الشرقية</span></label><label class="chip"><input type="radio" name="city" value="qassim"><span>القصيم</span></label><label class="chip"><input type="radio" name="city" value="south"><span>الجنوب</span></label><label class="chip"><input type="radio" name="city" value="north"><span>الشمال</span></label><label class="chip"><input type="radio" name="city" value="other"><span>غيرها</span></label></div></fieldset>
+<div class="box"><h3>تبي نكلمك؟ (اختياري)</h3><p>لو تبي تجربه قبل الناس أو نسألك عن رأيك، اترك اسمك ورقمك أو إيميلك. ما نستخدمه إلا لهالشي، وما نعطيه أحد.</p>
+<div class="row2"><input type="text" name="name" maxlength="60" placeholder="اسمك" autocomplete="name"><input type="text" name="contact" maxlength="100" placeholder="رقم جوالك أو إيميلك" autocomplete="tel" dir="auto"></div>
+<label class="consent"><input type="checkbox" name="consent"><span>أوافق تتواصلون معي بخصوص فزعة</span></label></div>
+<div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="priv">ما نحفظ عنوان جهازك. والاسم والتواصل ما ينحفظون إلا لو وافقت. تبي نحذف ردك؟ راسلنا على hala@nabix.sa</p>
+<div class="send"><button id="go" type="submit">أرسل</button><p class="msg" id="msg" role="status"></p></div>
+</form>
+</div>
+<div id="done" class="done" hidden><h2>وصل، شكراً لك 🙏</h2><p>رأيك بيفرق معنا. لو عندك أحد يهمه الموضوع، أرسل له الرابط.</p><div class="acts"><button id="cp" type="button">انسخ الرابط</button><a href="https://ifazaa.com/app/">جرّب فزعة الحين</a></div></div>
+</main>
+<footer><div class="wrap">© <span class="num">2026</span> مؤسسة نابيكس لتقنية المعلومات · جدة</div></footer>
+<script>
+(function(){
+var T={"lang": "ar", "one": ["intent", "price", "billing", "age", "gender", "city"], "many": ["pains", "now", "worry", "life"], "need": "جاوب على السؤال الأول بس، والباقي براحتك.", "err": "ما وصل، جرّب مرة ثانية.", "rate": "أرسلت أكثر من مرة، شكراً لك 🙏", "sending": "لحظة…", "send": "أرسل", "copied": "انسخ ✅"},f=document.getElementById("f"),msg=document.getElementById("msg"),btn=document.getElementById("go");
+try{if(localStorage.getItem("nx_survey_sent")){}}catch(e){}
+var src="";try{src=(new URLSearchParams(location.search).get("s")||"").toLowerCase().replace(/[^a-z0-9-]/g,"").slice(0,30)}catch(e){}
+f.addEventListener("submit",function(e){e.preventDefault();msg.textContent="";
+  var b={lang:T.lang,src:src,website:f.website.value};
+  T.one.forEach(function(k){var x=f.querySelector('input[name="'+k+'"]:checked');if(x)b[k]=x.value});
+  T.many.forEach(function(k){var a=[].map.call(f.querySelectorAll('input[name="'+k+'"]:checked'),function(x){return x.value});if(a.length)b[k]=a});
+  if(!b.intent){msg.textContent=T.need;document.getElementById("q-intent").scrollIntoView({behavior:"smooth",block:"center"});return}
+  b.wish=f.wish.value.trim();b.ideas=f.ideas.value.trim();
+  if(f.consent.checked){b.consent=true;b.name=f.name.value.trim();b.contact=f.contact.value.trim()}
+  btn.disabled=true;btn.textContent=T.sending;
+  fetch("https://api.ifazaa.com/nx-survey/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)})
+   .then(function(r){if(r.status===429){msg.textContent=T.rate;throw 0}if(!r.ok)throw 1;
+     try{localStorage.setItem("nx_survey_sent","1")}catch(e){}
+     document.getElementById("form").hidden=true;document.getElementById("done").hidden=false;window.scrollTo(0,0)})
+   .catch(function(x){if(x!==0)msg.textContent=T.err;btn.disabled=false;btn.textContent=T.send});
+});
+document.getElementById("cp").addEventListener("click",function(){var u=location.origin+location.pathname,el=this;
+  var ok=function(){el.textContent=T.copied};
+  if(navigator.share){navigator.share({url:u}).catch(function(){});return}
+  if(navigator.clipboard)navigator.clipboard.writeText(u).then(ok,function(){});});
+})();
+</script>
+</body></html>
