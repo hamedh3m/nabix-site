@@ -217,6 +217,39 @@ footer a{color:var(--muted);text-decoration:none}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}.b{opacity:1;transform:none}
 }
+
+/* Bix Living */
+#bix{overflow:hidden}
+#bix .bx-glow{position:absolute;inset:-20% -10% auto;height:70%;background:radial-gradient(60% 60% at 50% 30%,rgba(25,201,182,.14),transparent 70%);pointer-events:none;z-index:-1}
+.bx-mark{display:inline-flex;align-items:baseline;gap:2px;font-weight:700;font-size:15px;letter-spacing:.01em;direction:ltr;color:var(--ink);padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);margin-bottom:18px}
+.bx-mark b{font-weight:800}.bx-mark i{font-style:normal;color:var(--teal)}.bx-mark span{font-weight:400;color:var(--muted);margin-inline-start:4px}
+.bx-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch;margin-top:36px}
+.bx-scene{position:relative;border-radius:26px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));padding:24px;min-height:380px;display:flex;flex-direction:column;gap:18px}
+.bx-say{align-self:flex-start;display:flex;align-items:center;gap:12px;background:rgba(25,201,182,.1);border:1px solid rgba(25,201,182,.3);border-radius:18px;padding:12px 16px;font-size:clamp(17px,2.2vw,20px);font-weight:600;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.bx-say.out{opacity:0;transform:translateY(6px)}
+.bx-mic{width:30px;height:30px;border-radius:50%;background:var(--teal);display:grid;place-items:center;flex:none}
+.bx-mic svg{width:16px;height:16px;fill:none;stroke:var(--bg);stroke-width:2.2;stroke-linecap:round}
+.bx-devs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bx-dev{border-radius:18px;border:1px solid var(--line);background:rgba(0,0,0,.25);padding:14px 14px 12px;transition:border-color .5s var(--ease),background .5s var(--ease)}
+.bx-dev .h{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:14px}
+.bx-dev svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bx-dev .v{margin-top:10px;font-size:19px;font-weight:650;transition:color .5s var(--ease)}
+.bx-dev.on{border-color:rgba(25,201,182,.45);background:rgba(25,201,182,.07)}
+.bx-dev.on .h{color:var(--teal)}
+.bx-dev .dot{width:8px;height:8px;border-radius:50%;background:var(--dim);transition:background .5s}
+.bx-dev.on .dot{background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.bx-ai{margin-top:auto;display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--muted);line-height:1.7;border-top:1px dashed var(--line);padding-top:14px;transition:opacity .4s var(--ease)}
+.bx-ai b{color:var(--brass);font-weight:600;white-space:nowrap}
+.bx-ai.out{opacity:0}
+.bx-feats{display:grid;gap:14px}
+.bx-feat{border-radius:22px;border:1px solid var(--line);background:var(--card);padding:20px 22px}
+.bx-feat h3{margin:0 0 6px;font-size:19px;display:flex;align-items:center;gap:10px}
+.bx-feat h3 em{font-style:normal;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:rgba(242,181,68,.1);color:var(--brass);font-size:16px}
+.bx-feat p{margin:0;color:var(--muted);line-height:1.75;font-size:15.5px;text-wrap:pretty}
+.bx-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
+.bx-cta small{color:var(--muted);font-size:14px}
+@media (max-width:860px){.bx-grid{grid-template-columns:1fr}.bx-scene{min-height:0}}
+@media (prefers-reduced-motion:reduce){.bx-say,.bx-dev,.bx-ai{transition:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nabix.sa/#org","name":"نابيكس","alternateName":["Nabix","Nabix Information Technology"],"legalName":"مؤسسة نابيكس لتقنية المعلومات","url":"https://nabix.sa/","logo":"https://nabix.sa/icon-512.png","image":"https://nabix.sa/share.jpg","email":"hala@nabix.sa","foundingLocation":"Jeddah, Saudi Arabia","address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"},"identifier":{"@type":"PropertyValue","propertyID":"Unified National Number","value":"7055611177"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"hala@nabix.sa","availableLanguage":["ar","en"]},"brand":{"@type":"Brand","name":"فزعة","alternateName":"Fazaa","url":"https://ifazaa.com/"}},{"@type":"WebSite","@id":"https://nabix.sa/#site","url":"https://nabix.sa/","name":"نابيكس","alternateName":"Nabix","inLanguage":["ar","en"],"publisher":{"@id":"https://nabix.sa/#org"}}]}</script>
 </head>
@@ -295,7 +328,7 @@ footer a{color:var(--muted);text-decoration:none}
 
         <article class="tile t-homes rv">
           <span class="tag dev">قيد التطوير</span>
-          <h3>البيوت الذكية</h3>
+          <h3>البيوت الذكية <span style="font-weight:400;color:var(--muted);font-size:.6em;direction:ltr;unicode-bidi:isolate">Bix Living</span></h3>
           <p>قلها بصوتك، والبيت يتصرف.</p>
           <div class="wave" aria-hidden="true"><span></span><span style="animation-delay:.1s"></span><span style="animation-delay:.2s"></span><span style="animation-delay:.3s"></span><span style="animation-delay:.4s"></span><span style="animation-delay:.5s"></span><span style="animation-delay:.6s"></span></div>
           <div class="home-viz" id="home" aria-hidden="true">
@@ -303,6 +336,7 @@ footer a{color:var(--muted);text-decoration:none}
             <div class="dev-chip"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg>المكيف</div>
             <div class="dev-chip"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>الباب</div>
           </div>
+        <a class="go ghost" href="#bix" style="margin-top:14px;position:relative;z-index:2">اعرف أكثر عن Bix Living</a>
         </article>
 
         <article class="tile t-agents rv">
@@ -325,6 +359,26 @@ footer a{color:var(--muted);text-decoration:none}
         </article>
       </div>
     </div>
+  </section>
+
+    <section id="bix" aria-label="بكس ليفنق">
+    <div class="bx-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="rv"><span class="bx-mark"><b>bix</b><i>.</i><span>living</span></span> <span class="tag dev">قيد التطوير</span></div>
+      <p class="kicker rv">البيوت الذكية من نابيكس</p>
+      <h2 class="rv">بيتك يفهمك، ويتصرف قبل ما تطلب.</h2>
+      <p class="sub rv">علامة نابيكس للبيوت الذكية اسمها <bdi>Bix Living</bdi>: أجهزة مربوطة بمساعد ذكي يفهم لهجتك، يشغّل البيت بكلمة، ويتعلّم روتينك مع الوقت.</p>
+      <div class="bx-grid">
+        <div class="bx-scene rv" aria-hidden="true">
+          <div class="bx-say"><span class="bx-mic"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span class="bx-say-t">«طالع من البيت»</span></div>
+          <div class="bx-devs"><div class="bx-dev" data-i="0"><div class="h"><span>الإضاءة</span><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5V16h8v-2.5A6 6 0 0 0 12 3z"/></svg></div><div class="v">مطفأة</div></div><div class="bx-dev" data-i="1"><div class="h"><span>المكيّف</span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="8" rx="2"/><path d="M7 17v2M12 17v3M17 17v2"/></svg></div><div class="v">مطفأ</div></div><div class="bx-dev" data-i="2"><div class="h"><span>الباب</span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div class="v">مقفول</div></div><div class="bx-dev" data-i="3"><div class="h"><span>الكاميرات</span><svg viewBox="0 0 24 24"><path d="M3 7h12v10H3zM15 10l6-3v10l-6-3"/></svg></div><div class="v">تشتغل</div></div></div>
+          <div class="bx-ai"><b>فزعة البيت:</b><span class="bx-ai-t">قفلت الباب وطفّيت كل شي. وبشغّل المكيّف قبل ما توصل بـ15 دقيقة.</span></div>
+        </div>
+        <div class="bx-feats"><div class="bx-feat rv"><h3><em>🗣</em>قلها بصوتك</h3><p>تكلّم البيت بلهجتك السعودية مثل ما تكلّم أحد من أهلك. ما تحتاج أوامر محفوظة ولا تطبيق لكل جهاز.</p></div><div class="bx-feat rv"><h3><em>✦</em>يتعلّم روتينك</h3><p>يلاحظ متى تطلع ومتى ترجع ومتى تنام، ويقترح عليك يجهّز البيت قبلك، وأنت توافق أو ترفض.</p></div><div class="bx-feat rv"><h3><em>🔒</em>خصوصيتك داخل بيتك</h3><p>الكاميرات والأجهزة داخل البيت حساسة، فنصمم كل شي على إن بياناتك لك وحدك.</p></div></div>
+      </div>
+      <div class="bx-cta rv"><a class="go" href="#contact">تبي يكون بيتك من أوائل البيوت؟</a><small>نشتغل عليه الحين، ونبدأ بعدد محدود من البيوت في جدة.</small></div>
+    </div>
+    <script>(function(){var S=[{"say": "طالع من البيت", "v": ["مطفأة", "مطفأ", "مقفول", "تشتغل"], "on": [0, 0, 1, 1], "ai": "قفلت الباب وطفّيت كل شي. وبشغّل المكيّف قبل ما توصل بـ15 دقيقة."}, {"say": "وقت النوم", "v": ["خافتة 10٪", "24°", "مقفول", "تشتغل"], "on": [1, 1, 1, 1], "ai": "كل ليلة تنام بهالوقت تقريباً، فبجهّز البيت لحالي من بكرة إذا تبي."}, {"say": "جاي البيت", "v": ["تنوّر المدخل", "23°", "يفتح لك", "مطفأة"], "on": [1, 1, 0, 0], "ai": "لاحظت إن الجو حار اليوم، فبرّدت الصالة قبل ما توصل."}];var r=document.getElementById("bix");if(!r)return;var say=r.querySelector(".bx-say"),st=r.querySelector(".bx-say-t"),ai=r.querySelector(".bx-ai"),at=r.querySelector(".bx-ai-t"),dv=r.querySelectorAll(".bx-dev");var i=0;function show(k){var s=S[k];st.textContent="«"+s.say+"»";at.textContent=s.ai;dv.forEach(function(d,j){d.querySelector(".v").textContent=s.v[j];d.classList.toggle("on",!!s.on[j])})}show(0);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;setInterval(function(){if(document.hidden)return;say.classList.add("out");ai.classList.add("out");setTimeout(function(){i=(i+1)%S.length;show(i);say.classList.remove("out");ai.classList.remove("out")},420)},4200)})();</script>
   </section>
 
   <section class="tease3" aria-label="قريباً"><div class="wrap rv"><p>شي صغير، يعرف عنك أكثر مما تتوقع.</p><span>قريباً</span></div></section>
